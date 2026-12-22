@@ -55,7 +55,7 @@ export default function Contact() {
               <img src="/images/home-new/why.webp" alt="ATS community" loading="lazy" decoding="async" />
             </div>
           </div>
-          <ContactStrip email="enquiry@atsproject.in" location="Noida, Greater Noida & Ghaziabad" />
+          
           <div className="ap-center">
             <a className="ap-btn red" href={"tel:+" + SITE.phoneIntl} onClick={() => track("call_click")}>
               <Icon name="phone" size={20} /> Call {SITE.phoneDisplay}

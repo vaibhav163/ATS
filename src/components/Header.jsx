@@ -60,10 +60,6 @@ export default function Header() {
             <a href={"tel:+" + SITE.phoneIntl} data-track="call_click" onClick={() => track("call_click")}>
               <Icon name="phone" size={15} /> {SITE.phoneDisplay}
             </a>
-            <i aria-hidden="true">|</i>
-            <a className="ah-top-enq" href="mailto:enquiry@atsproject.in">
-              <Icon name="mail" size={15} /> enquiry@atsproject.in
-            </a>
           </div>
         </div>
       </div>

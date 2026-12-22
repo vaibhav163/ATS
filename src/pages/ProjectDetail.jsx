@@ -237,7 +237,7 @@ export default function ProjectDetail() {
     ? ["Office Space", "Retail Shop", "Investment", "Site Visit"]
     : p.type === "Plots" ? ["Residential Plot", "Investment", "Site Visit"]
     : ["2 BHK", "3 BHK", "4 BHK", "Luxury Residence", "Site Visit"];
-  const email = isBouquet ? "info@atsbouquet.in" : "info@atsproject.in";
+  const email = isBouquet ? "info@atsbouquet.in" : "atsproject019@gmail.com";
   const detailBtn = (intent, button, cls, children) => (
     <button type="button" className={cls} onClick={() => lead(intent, button)}>{children}</button>
   );

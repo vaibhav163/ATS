@@ -98,12 +98,6 @@ export default function Footer() {
             </nav>
             <div className="ah-foot-contact">
               <h3>Contact Us</h3>
-              <a href={"tel:+" + SITE.phoneIntl} data-track="call_click" onClick={() => track("call_click")}>
-                <span className="ah-fc-ico"><Icon name="phone" size={16} /></span> {SITE.phoneDisplay}
-              </a>
-              <a href="mailto:info@atsproject.in">
-                <span className="ah-fc-ico"><Icon name="mail" size={16} /></span> info@atsproject.in
-              </a>
               <Link to="/">
                 <span className="ah-fc-ico"><Icon name="globe" size={16} /></span> www.atsproject.in
               </Link>
