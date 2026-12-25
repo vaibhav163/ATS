@@ -59,7 +59,7 @@ export default function Footer() {
                 <li><Link to="/about">About Us</Link></li>
                 <li><Link to="/projects">ATS Projects</Link></li>
                 <li><Link to="/projects?city=noida">Property by Location</Link></li>
-                <li><Link to="/projects?type=Residential">Property by Type</Link></li>
+                <li><Link to="/residential-projects">Property by Type</Link></li>
                 <li><Link to="/blogs">Blogs</Link></li>
                 <li><Link to="/contact">Contact Us</Link></li>
               </ul>
@@ -88,12 +88,12 @@ export default function Footer() {
             <nav aria-label="Explore by configuration">
               <h3>Explore by Configuration</h3>
               <ul>
-                <li><Link to="/projects?bhk=2&city=noida">2 BHK Flats in Noida</Link></li>
-                <li><Link to="/projects?bhk=3&city=noida">3 BHK Flats in Noida</Link></li>
-                <li><Link to="/projects?bhk=4&city=noida">4 BHK Flats in Noida</Link></li>
-                <li><Link to="/projects?bhk=2&city=greater-noida">2 BHK Flats in Greater Noida</Link></li>
-                <li><Link to="/projects?bhk=3&city=greater-noida">3 BHK Flats in Greater Noida</Link></li>
-                <li><Link to="/projects?bhk=4&city=greater-noida">4 BHK Flats in Greater Noida</Link></li>
+                <li><Link to="/2-bhk-projects">2 BHK Flats</Link></li>
+                <li><Link to="/3-bhk-projects">3 BHK Flats</Link></li>
+                <li><Link to="/4-bhk-projects">4 BHK Flats</Link></li>
+                <li><Link to="/5-bhk-projects">5 BHK Flats</Link></li>
+                <li><Link to="/residential-projects">Residential Projects</Link></li>
+                <li><Link to="/commercial-projects">Commercial Projects</Link></li>
               </ul>
             </nav>
             <div className="ah-foot-contact">

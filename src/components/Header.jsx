@@ -94,12 +94,13 @@ export default function Header() {
             ["All Cities", "/projects"],
           ])}
           {menu("type", "Property Type", [
-            ["Residential", "/projects?type=Residential"],
-            ["Commercial", "/projects?type=Commercial"],
+            ["Residential", "/residential-projects"],
+            ["Commercial", "/commercial-projects"],
             ["Residential Plots", "/projects?type=Plots"],
-            ["2 BHK Flats", "/projects?bhk=2"],
-            ["3 BHK Flats", "/projects?bhk=3"],
-            ["4 BHK Flats", "/projects?bhk=4"],
+            ["2 BHK Flats", "/2-bhk-projects"],
+            ["3 BHK Flats", "/3-bhk-projects"],
+            ["4 BHK Flats", "/4-bhk-projects"],
+            ["5 BHK Flats", "/5-bhk-projects"],
           ])}
           <NavLink to="/blogs" onClick={close}>Blogs</NavLink>
           <NavLink to="/contact" onClick={close}>Contact</NavLink>
