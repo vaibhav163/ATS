@@ -4,6 +4,7 @@ import { FocusLinks, SectionHead } from "../components/PageBits.jsx";
 import ProjectCard, { SkeletonCards } from "../components/ProjectCard.jsx";
 import Seo from "../components/Seo.jsx";
 import { CITIES, SITE } from "../config.js";
+import { LANDINGS, landingProjects } from "../data/landings.js";
 import { PROJECTS, sortProjects, statusLabel } from "../data/projects/index.js";
 import { track } from "../lib/tracking.js";
 
@@ -107,6 +108,14 @@ export default function Projects() {
             {bhk ? (
               <button type="button" className="ap-chip on" onClick={() => set("bhk", "")}>{bhk} BHK ×</button>
             ) : null}
+          </div>
+          <div className="ap-chip-row" aria-label="Browse by configuration and type">
+            <b>Browse:</b>
+            {LANDINGS.map((l) => (
+              <Link key={l.slug} className="ap-chip" to={"/" + l.slug}>
+                {l.label} ({landingProjects(l).length})
+              </Link>
+            ))}
           </div>
         </div>
 

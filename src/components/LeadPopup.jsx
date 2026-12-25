@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { SITE } from "../config.js";
+import { LANDINGS } from "../data/landings.js";
 import { PROJECTS, projectBySlug, sortProjects } from "../data/projects/index.js";
 import { submitLead, validName, validPhone } from "../lib/lead.js";
 import { useToast } from "./Toast.jsx";
@@ -16,7 +17,8 @@ function eligible(pathname) {
   return (
     pathname === "/" ||
     /^\/projects\/[a-z0-9-]+$/.test(pathname) ||
-    /^\/projects-in-[a-z-]+$/.test(pathname)
+    /^\/projects-in-[a-z-]+$/.test(pathname) ||
+    LANDINGS.some((l) => pathname === "/" + l.slug)
   );
 }
 

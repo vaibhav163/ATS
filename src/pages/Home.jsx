@@ -53,9 +53,9 @@ const LOCATIONS = [
 ];
 
 const CONFIGS = [
-  { t: ["2 BHK", "Flats"], img: "cfg-2", icon: "plan", to: "/projects?bhk=2", btn: "Explore 2 BHK", text: "Compact, functional and well-designed homes for modern living." },
-  { t: ["3 BHK", "Flats"], img: "cfg-3", icon: "sofa", to: "/projects?bhk=3", btn: "Explore 3 BHK", text: "Spacious homes with a perfect balance of comfort and style." },
-  { t: ["4 BHK", "Flats"], img: "cfg-4", icon: "bed", to: "/projects?bhk=4", btn: "Explore 4 BHK", text: "Expansive residences designed for larger families and premium living." },
+  { t: ["2 BHK", "Flats"], img: "cfg-2", icon: "plan", to: "/2-bhk-projects", btn: "Explore 2 BHK", text: "Compact, functional and well-designed homes for modern living." },
+  { t: ["3 BHK", "Flats"], img: "cfg-3", icon: "sofa", to: "/3-bhk-projects", btn: "Explore 3 BHK", text: "Spacious homes with a perfect balance of comfort and style." },
+  { t: ["4 BHK", "Flats"], img: "cfg-4", icon: "bed", to: "/4-bhk-projects", btn: "Explore 4 BHK", text: "Expansive residences designed for larger families and premium living." },
   { t: ["Luxury", "Apartments"], img: "cfg-lux", icon: "diamond", to: "/projects?type=Residential&q=Luxury", btn: "Explore Luxury Homes", text: "Exclusive homes with premium amenities, elegant design and a refined lifestyle." },
 ];
 
@@ -221,7 +221,7 @@ export default function Home() {
           </p>
           <div className="ah-hero-feats">
             {[["building", "Residential Apartments"], ["leaf", "Green Living"], ["pin", "Prime Locations"], ["award", "Trusted Developer"]].map(([ic, t]) => (
-              <button type="button" key={t} onClick={() => navigate("/projects?type=Residential")}>
+              <button type="button" key={t} onClick={() => navigate("/residential-projects")}>
                 <Icon name={ic} size={34} /><span>{t}</span>
               </button>
             ))}
@@ -449,18 +449,18 @@ export default function Home() {
             A Complete Lifestyle at <em>ATS Communities</em>
           </Head>
           <div className="ah-amen">
-            <button type="button" className="ah-amen-main" onClick={() => navigate("/projects?type=Residential")} aria-label="Explore ATS residential projects">
+            <button type="button" className="ah-amen-main" onClick={() => navigate("/residential-projects")} aria-label="Explore ATS residential projects">
               <img src={IMG + "am-pool.webp"} alt="Swimming pool at an ATS community" loading="lazy" decoding="async" />
             </button>
             {[["am-tennis", "Tennis court"], ["am-gym", "Gym and fitness centre"], ["am-kids", "Kids play area"], ["am-club", "Clubhouse lounge"]].map(([img, alt]) => (
-              <button type="button" key={img} onClick={() => navigate("/projects?type=Residential")} aria-label="Explore ATS residential projects">
+              <button type="button" key={img} onClick={() => navigate("/residential-projects")} aria-label="Explore ATS residential projects">
                 <img src={IMG + img + ".webp"} alt={alt} loading="lazy" decoding="async" />
               </button>
             ))}
           </div>
           <div className="ah-strip pill amen">
             {[["pool", "Swimming Pool"], ["tennis", "Tennis Court"], ["gym", "Gym & Fitness"], ["kids", "Kids' Play Area"], ["club", "Clubhouse"], ["yoga", "Yoga & Wellness"], ["tree", "Landscaped Gardens"], ["shield", "24×7 Security"]].map(([ic, t]) => (
-              <button type="button" key={t} onClick={() => navigate("/projects?type=Residential")}>
+              <button type="button" key={t} onClick={() => navigate("/residential-projects")}>
                 <Icon name={ic} size={32} /><span>{t}</span>
               </button>
             ))}
@@ -514,7 +514,7 @@ export default function Home() {
           </Head>
           <div className="ah-grid2">
             <article className="ah-big-card">
-              <Link to="/projects?type=Commercial" aria-label="Explore ATS commercial projects">
+              <Link to="/commercial-projects" aria-label="Explore ATS commercial projects">
                 <img src={IMG + "commercial.webp"} alt="ATS commercial high-street retail" loading="lazy" decoding="async" />
               </Link>
               <div>
@@ -524,7 +524,7 @@ export default function Home() {
                   <span><Icon name="building" size={28} />Office Spaces in Greater Noida</span>
                   <span><Icon name="chart" size={28} />High Investment Potential</span>
                 </div>
-                <Link className="ah-btn red" to="/projects?type=Commercial">Explore Commercial Properties <span aria-hidden="true">→</span></Link>
+                <Link className="ah-btn red" to="/commercial-projects">Explore Commercial Properties <span aria-hidden="true">→</span></Link>
               </div>
             </article>
             <article className="ah-big-card">
