@@ -67,8 +67,8 @@ const project = {
   ],
   "plans": [],
   "locationMap": "/images/projects/ats-destinaire-phase-2-sector-1/location-map.webp",
-  "metaTitle": "ATS Destinaire Phase 2 Noida Extension At Sector 1 Greater Noida",
-  "metaDesc": "ATS Destinaire Phase 2 is an upcoming residential tower at Sector 1 Noida Extension. The project offers 2 and 3 BHK spacious apartments with amenities In Greater Noida.",
+  "metaTitle": "ATS Destinaire Phase 2 — Sector 1, Greater Noida West",
+  "metaDesc": "ATS Destinaire Phase 2 in Sector 1, Greater Noida West: 3 & 4 BHK homes. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-greater-noida/ats-destinaire-phase-2-sector-1/index.html",
   "partial": false,
   "reraNote": "Coming Soon"

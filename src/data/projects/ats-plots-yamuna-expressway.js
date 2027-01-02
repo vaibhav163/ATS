@@ -45,8 +45,8 @@ const project = {
   ],
   "plans": [],
   "locationMap": "/images/projects/ats-plots-yamuna-expressway/location-map.webp",
-  "metaTitle": "ATS Homekraft Plots Yamuna Expressway - Plotted Development At Greater Noida",
-  "metaDesc": "ATS Homekraft Plots Yamuna Expressway is an upcoming plotted development at Greater Noida by ATS Group. The project offers luxurious plots with modern amenities.",
+  "metaTitle": "ATS Plots Yamuna Expressway — Greater Noida | ATS Projects",
+  "metaDesc": "ATS Plots Yamuna Expressway in Yamuna Expressway Greater Noida: residential plots. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-greater-noida/ats-plots-yamuna-expressway/index.html",
   "partial": false
 };

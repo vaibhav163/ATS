@@ -55,8 +55,8 @@ const project = {
     "/images/projects/ats-kinghood-drive-sector-152/plan-3.webp"
   ],
   "locationMap": "/images/projects/ats-kinghood-drive-sector-152/location-map.webp",
-  "metaTitle": "ATS Kinghood Drive - Commercial Project In Sector 152 Noida",
-  "metaDesc": "ATS Kinghood Drive is a new launch commercial development at Sector 152 Noida by ATS. The project offers high street retail shops and offices In your budget.",
+  "metaTitle": "ATS Kinghood Drive — Sector 152, Noida | ATS Projects",
+  "metaDesc": "ATS Kinghood Drive in Sector 152, Noida: commercial spaces. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-noida/ats-kinghood-drive-sector-152/index.html",
   "partial": false
 };

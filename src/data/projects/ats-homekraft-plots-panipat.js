@@ -42,8 +42,8 @@ const project = {
   ],
   "plans": [],
   "locationMap": "/images/projects/ats-homekraft-plots-panipat/location-map.webp",
-  "metaTitle": "ATS Homekraft Plots Panipat - New Launch Plotted Development",
-  "metaDesc": "ATS Homekraft Plots Panipat, latest plotted project at Panipat by ATS Homekraft Group. The project is best for living and investment purpose.",
+  "metaTitle": "ATS Homekraft Plots Panipat — Haryana | ATS Projects",
+  "metaDesc": "ATS Homekraft Plots Panipat in Haryana: residential plots. View price, floor plans, gallery & RERA details. Call +91 87997 56026. Enquire for a site visit.",
   "sourceUrl": "https://www.atsproject.in/projects-in-panipat/ats-homekraft-plots-panipat/index.html",
   "partial": false
 };

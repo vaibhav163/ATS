@@ -9,7 +9,7 @@ export default function Blogs() {
   useEffect(() => { track("page_view", { view: "blogs" }); }, []);
   return (
     <div className="ap">
-      <Seo title="Blogs — ATS Group Project Guides | ATS Projects, "
+      <Seo title="ATS Group Project Guides & Buyer Updates | Blogs"
         description="Buyer guides and updates on ATS Group projects in Noida, Greater Noida and Ghaziabad — RERA status, prices, connectivity and what to verify before booking."
         path="blogs" />
       <section className="ap-page-hero">

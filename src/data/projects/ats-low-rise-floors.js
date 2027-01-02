@@ -37,8 +37,8 @@ const project = {
   "gallery": [],
   "plans": [],
   "locationMap": "/images/projects/ats-low-rise-floors/location-map.webp",
-  "metaTitle": "ATS Sohna Low Rise Floors | Upcoming Residential Project In Sohna",
-  "metaDesc": "ATS Sohna Low Rise Floors is a pre-launch housing project by ATS Homekraft. The project offers low rise residences at affordable price.",
+  "metaTitle": "ATS Low Rise Floors Sohna — Sohna | ATS Projects",
+  "metaDesc": "ATS Low Rise Floors Sohna in Sohna: 2 & 3 BHK homes. View price, floor plans, gallery & RERA details. Call +91 87997 56026. Enquire for a site visit.",
   "sourceUrl": "https://www.atsproject.in/projects-in-sohna/ats-low-rise-floors/index.html",
   "partial": false
 };

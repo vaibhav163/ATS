@@ -67,8 +67,8 @@ const project = {
     "/images/projects/ats-dolce-phase-2-zeta-1/plan-1.webp"
   ],
   "locationMap": "/images/projects/ats-dolce-phase-2-zeta-1/location-map.webp",
-  "metaTitle": "ATS Dolce Phase 2 Zeta 1 - Flats And Villas In Greater Noida",
-  "metaDesc": "ATS Dolce Phase 2 is a luxurious residential development at Zeta 1, Greater Noida. The project offering 2 and 3 BHK Homes and villas with fantastic facilities.",
+  "metaTitle": "ATS Dolce Phase 2 — Zeta 1, Greater Noida West",
+  "metaDesc": "ATS Dolce Phase 2 in Zeta 1, Greater Noida West: 3 & 4 BHK homes. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-greater-noida/ats-dolce-phase-2-zeta-1/index.html",
   "partial": false
 };

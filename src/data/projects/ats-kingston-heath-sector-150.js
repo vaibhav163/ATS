@@ -76,8 +76,8 @@ const project = {
     "/images/projects/ats-kingston-heath-sector-150/plan-3.webp"
   ],
   "locationMap": "/images/projects/ats-kingston-heath-sector-150/location-map.webp",
-  "metaTitle": "ATS Kingston Heath Sector 150 Noida | Premium Residential Project",
-  "metaDesc": "ATS Kingston Heath is an upcoming residential project in Sector 150 Noida developed by ATS Greens offering luxurious 3 and 4 BHK apartments at an affordable price with lifestyle amenities.",
+  "metaTitle": "ATS Kingston Heath — Sports City, Sector 150, Noida",
+  "metaDesc": "ATS Kingston Heath in Sports City, Sector 150, Noida: 3 & 4 BHK homes. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-noida/ats-kingston-heath-sector-150/index.html",
   "partial": false
 };

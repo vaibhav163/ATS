@@ -116,8 +116,8 @@ const project = {
     "/images/projects/ats-knightsbridge-sector-124/plan-3.webp"
   ],
   "locationMap": "/images/projects/ats-knightsbridge-sector-124/location-map.webp",
-  "metaTitle": "ATS Knightsbridge -  4/6 BHK Apartments In Sector 124 Noida",
-  "metaDesc": "ATS Knightsbridge is a luxury residential development in Sector 124 Noida developed by ATS Group. It is offering five imposing towers of flats with unique features.",
+  "metaTitle": "ATS Knightsbridge — Sector 124, Noida | ATS Projects",
+  "metaDesc": "ATS Knightsbridge in Sector 124, Noida: 4 & 6 BHK homes. View price, floor plans, gallery & RERA details. Call +91 87997 56026. Enquire for a site visit.",
   "sourceUrl": "https://www.atsproject.in/projects-in-noida/ats-knightsbridge-sector-124/index.html",
   "partial": false
 };

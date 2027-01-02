@@ -77,8 +77,8 @@ const project = {
     "/images/projects/ats-homekraft-pious-hideaways-sector-150-noida-expressway/plan-3.webp"
   ],
   "locationMap": "/images/projects/ats-homekraft-pious-hideaways-sector-150-noida-expressway/location-map.webp",
-  "metaTitle": "ATS Homekraft Pious Hideaways - 3 BHK Residences In Sector 150 Noida",
-  "metaDesc": "ATS Pious Hideaways is a luxurious residential project located at Sector 150 Noida. ATS Homkeraft Pious Hideaways offers 3 BHK Residences with modern amenities.",
+  "metaTitle": "ATS Homekraft Pious Hideaways — Sector 150, Noida Expressway",
+  "metaDesc": "ATS Homekraft Pious Hideaways in Sector 150, Noida Expressway, Noida: 3 BHK homes. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-noida/ats-homekraft-pious-hideaways-sector-150-noida-expressway/index.html",
   "partial": false
 };

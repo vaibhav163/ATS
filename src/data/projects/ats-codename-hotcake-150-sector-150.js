@@ -76,8 +76,8 @@ const project = {
     "/images/projects/ats-codename-hotcake-150-sector-150/plan-3.webp"
   ],
   "locationMap": "/images/projects/ats-codename-hotcake-150-sector-150/location-map.webp",
-  "metaTitle": "ATS Codename Hotcake Sector 150 Noida - 3 & 4 BHK Golf Residences",
-  "metaDesc": "ATS Codename Hotcake is a new launch residential project located at Sector 150 Noida. The project offers 3 BHK & 4 BHK residences with modern facilities.",
+  "metaTitle": "ATS Codename Hotcake 150 — Sports City, Sector 150, Noida",
+  "metaDesc": "ATS Codename Hotcake 150 in Sports City, Sector 150, Noida: 3 & 4 BHK homes. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-noida/ats-codename-hotcake-150-sector-150/index.html",
   "partial": false
 };

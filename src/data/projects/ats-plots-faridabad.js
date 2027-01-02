@@ -26,8 +26,8 @@ const project = {
   "gallery": [],
   "plans": [],
   "locationMap": "/images/projects/ats-plots-faridabad/location-map.webp",
-  "metaTitle": "ATS Plots Faridabad by Homekraft | Plots In Faridabad",
-  "metaDesc": "ATS Faridabad Plots is an upcoming plotted development by ATS Homekraft. The property offers spacious plots with latest facilities.",
+  "metaTitle": "ATS Plots Faridabad — Faridabad | ATS Projects",
+  "metaDesc": "ATS Plots Faridabad in Faridabad: residential plots. View price, floor plans, gallery & RERA details. Call +91 87997 56026. Enquire for a site visit.",
   "sourceUrl": "https://www.atsproject.in/projects-in-faridabad/ats-plots-faridabad/index.html",
   "partial": false
 };

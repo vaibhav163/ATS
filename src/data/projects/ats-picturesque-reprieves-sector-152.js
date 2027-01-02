@@ -62,8 +62,8 @@ const project = {
     "/images/projects/ats-picturesque-reprieves-sector-152/plan-3.webp"
   ],
   "locationMap": "/images/projects/ats-picturesque-reprieves-sector-152/location-map.webp",
-  "metaTitle": "ATS Picturesque Reprieves  -  Apartments In Sector 152 Noida",
-  "metaDesc": "ATS Picturesque Reprieves is a new launch residential project offering 3 and 4 BHK apartments with modern facilities. The project is located at Sector 152 Noida.",
+  "metaTitle": "ATS Picturesque Reprieves — Sector 152, Noida | ATS Projects",
+  "metaDesc": "ATS Picturesque Reprieves in Sector 152, Noida: 3 & 4 BHK homes. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-noida/ats-picturesque-reprieves-sector-152/index.html",
   "partial": false
 };

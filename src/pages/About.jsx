@@ -79,7 +79,7 @@ export default function About() {
             title={<>How This Website <em>Works for You</em></>} />
           <div className="ap-why-grid" style={{ gridTemplateColumns: "repeat(3,1fr)" }}>
             {[["shield", "Channel Partner Desk",
-               "This website is operated by an  of ATS Group — it is not the official ATS Group website. Your enquiry comes to us, and we arrange site visits, price lists and booking assistance."],
+               "This website is operated by a channel partner of ATS Group — it is not the official ATS Group website. Your enquiry comes to us, and we arrange site visits, price lists and booking assistance."],
               ["globe", "Official Developer Website",
                "Project details on the developer's official website prevail over anything on this site. Always verify RERA registration on the state RERA portal before booking."],
               ["pin", "Start in Focus Cities",

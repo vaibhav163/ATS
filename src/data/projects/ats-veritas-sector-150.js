@@ -65,8 +65,8 @@ const project = {
   ],
   "plans": [],
   "locationMap": "/images/projects/ats-veritas-sector-150/location-map.webp",
-  "metaTitle": "ATS Veritas Sector 150 - Upcoming Residential Project in Noida",
-  "metaDesc": "ATS Veritas is a pre-launch residential development at Sector 150 Noida. The project offers apartments & penthouses with facilities.",
+  "metaTitle": "ATS Veritas — Sector 150, Noida | ATS Projects",
+  "metaDesc": "ATS Veritas in Sector 150, Noida: residential project. View price, floor plans, gallery & RERA details. Call +91 87997 56026. Enquire for a site visit.",
   "sourceUrl": "https://www.atsproject.in/projects-in-noida/ats-veritas-sector-150/index.html",
   "partial": false
 };

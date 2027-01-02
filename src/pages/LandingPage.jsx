@@ -24,15 +24,12 @@ export default function LandingPage({ landing }) {
   if (!landing) return <NotFound />;
 
   const cities = [...new Set(list.map((p) => p.cityName))];
-  const title =
-    landing.h1a + " in Noida, Greater Noida & Ghaziabad | Channel Partner";
+  const title = landing.h1a + " in Noida & Greater Noida";
   const description =
     list.length > 0
-      ? "Explore " + list.length + " " + landing.h1a + ": " +
-        list.slice(0, 4).map((p) => p.name).join(", ") +
-        (list.length > 4 ? " and more" : "") +
-        ". Prices, floor plans, galleries and RERA details. Call +91 87997 56026."
-      : "No " + landing.h1a + " are listed right now. Browse all ATS Group projects in Noida, Greater Noida and Ghaziabad, or call +91 87997 56026 for upcoming options.";
+      ? "Explore " + list.length + " " + landing.h1a +
+        " — prices, floor plans, galleries and RERA details, main focus Noida & Greater Noida. Call +91 87997 56026."
+      : "No " + landing.h1a + " are listed right now. Browse all ATS Group projects in Noida, Greater Noida and Ghaziabad, or call +91 87997 56026.";
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [

@@ -107,8 +107,8 @@ const project = {
     "/images/projects/ats-pristine-golf-villas-sector-150-noida-expressway/plan-3.webp"
   ],
   "locationMap": "/images/projects/ats-pristine-golf-villas-sector-150-noida-expressway/location-map.webp",
-  "metaTitle": "ATS Pristine Golf Villas -  4 BHK Villas In Sector 150 Noida",
-  "metaDesc": "ATS Pristine Golf Villas is a luxurious residential project that offers 4 BHK Villas with unique amenities and easy connectivity. ATS Pristine located in Sector 150 Noida.",
+  "metaTitle": "ATS Pristine Golf Villas — Sector 150, Noida Expressway",
+  "metaDesc": "ATS Pristine Golf Villas in Sector 150, Noida Expressway, Noida: 4 BHK villas. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-noida/ats-pristine-golf-villas-sector-150-noida-expressway/index.html",
   "partial": false
 };

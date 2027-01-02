@@ -78,7 +78,7 @@ const FAQS = [
   },
   {
     q: "Can I get assistance with site visits and project details?",
-    a: "Yes. As an , our team can share price lists, floor plans and RERA details, and schedule site visits across ATS projects. Call " + SITE.phoneDisplay + " or submit the enquiry form.",
+    a: "Yes. Our channel-partner team can share price lists, floor plans and RERA details, and schedule site visits across ATS projects. Call " + SITE.phoneDisplay + " or submit the enquiry form.",
   },
 ];
 
@@ -135,7 +135,7 @@ export default function Home() {
         "@id": SITE.url + "/#business",
         name: SITE.name,
         description:
-          " for ATS Group (ATS Greens & ATS Homekraft) projects across Noida, Greater Noida and Ghaziabad.",
+          "Channel-partner website for ATS Group (ATS Greens & ATS Homekraft) projects across Noida, Greater Noida and Ghaziabad.",
         url: SITE.url + "/",
         logo: SITE.url + SITE.logo,
         telephone: "+91-8799756026",

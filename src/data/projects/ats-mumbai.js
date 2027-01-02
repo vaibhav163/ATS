@@ -37,8 +37,8 @@ const project = {
   "gallery": [],
   "plans": [],
   "locationMap": "/images/projects/ats-mumbai/location-map.webp",
-  "metaTitle": "ATS Homekraft Mumbai | Upcoming Project In Mumbai",
-  "metaDesc": "ATS Homekraft launches first project in Mumbai. Ats Mumbai offers luxurious apartments designed with modern facilities.",
+  "metaTitle": "ATS Mumbai — Mumbai | ATS Projects",
+  "metaDesc": "ATS Mumbai in Mumbai: 2 & 3 BHK homes. View price, floor plans, gallery & RERA details. Call +91 87997 56026. Enquire for a site visit.",
   "sourceUrl": "https://www.atsproject.in/projects-in-mumbai/ats-mumbai/index.html",
   "partial": false
 };

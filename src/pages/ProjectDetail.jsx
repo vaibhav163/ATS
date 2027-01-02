@@ -624,7 +624,7 @@ export default function ProjectDetail() {
           </div>
           <ContactStrip email={email} location={loc} />
           <p className="ap-text" style={{ textAlign: "center", marginTop: 26 }}>
-            Disclaimer: This page is by an  of ATS Group, not the official ATS
+            Disclaimer: This page is by a channel partner of ATS Group, not the official ATS
             website. Prices, availability and images are for reference — verify RERA and details on official
             sources before booking.
           </p>

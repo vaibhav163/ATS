@@ -48,23 +48,23 @@ export default function Seo({ title, description, path = "", image, jsonLd }) {
 // The per-page SEO values for the main (non-project) pages.
 export const PAGE_SEO = {
   home: {
-    t: "ATS Projects in Noida, Greater Noida & Ghaziabad | ",
-    d: "Explore 30 ATS Group projects — ATS Knightsbridge, Le Grandiose, Picturesque Reprieves, Pious Hideaways, Destinaire, Happy Trails and more across Noida, Greater Noida and Ghaziabad. Call +91 87997 56026.",
+    t: "ATS Projects in Noida, Greater Noida & Ghaziabad",
+    d: "Explore 55 ATS Group projects in Noida, Greater Noida & Ghaziabad — prices, floor plans, galleries & RERA details. Call +91 87997 56026.",
   },
   projects: {
-    t: "All ATS Group Projects — Noida, Greater Noida & Ghaziabad",
-    d: "Browse all 30 ATS Group (ATS Greens & ATS Homekraft) projects: luxury residences, commercial spaces and plots across Noida, Greater Noida and Ghaziabad. Prices, floor plans, galleries and RERA details. Call +91 87997 56026.",
+    t: "55 ATS Projects in Noida, Greater Noida & Ghaziabad",
+    d: "Browse all 55 ATS Group projects with prices, floor plans, galleries and RERA details. Main focus Noida, Greater Noida and Ghaziabad. Call +91 87997 56026.",
   },
   about: {
-    t: "About ATS Group | ATS Greens & ATS Homekraft — Channel Partner",
-    d: "ATS Group (ATS Greens, founded 1998) is a Noida-based developer known for green, low-density residential communities delivered across NCR. Learn about the portfolio and this channel-partner website.",
+    t: "About ATS Group — ATS Greens & ATS Homekraft",
+    d: "About ATS Group (ATS Greens & ATS Homekraft), founded 1998 — green, low-density communities across NCR. A channel-partner website, not the official site.",
   },
   contact: {
     t: "Enquire — ATS Group Projects | Call +91 87997 56026",
-    d: "Enquire about any ATS Group project: price lists, availability, site visits and booking assistance from the  desk. Call or WhatsApp +91 87997 56026.",
+    d: "Enquire about any ATS Group project: price lists, availability, site visits and booking help from our channel-partner desk. Call +91 87997 56026.",
   },
   notfound: {
-    t: "Page Not Found (404) | ATS Projects — ",
-    d: "The page you requested could not be found. Browse all ATS Group projects in Noida, Greater Noida and Ghaziabad instead.",
+    t: "Page Not Found (404) | ATS Projects",
+    d: "The page you requested could not be found. Browse all 55 ATS Group projects in Noida, Greater Noida and Ghaziabad instead, or call +91 87997 56026.",
   },
 };

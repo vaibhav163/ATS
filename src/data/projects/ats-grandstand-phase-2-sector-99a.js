@@ -69,8 +69,8 @@ const project = {
     "/images/projects/ats-grandstand-phase-2-sector-99a/plan-3.webp"
   ],
   "locationMap": "/images/projects/ats-grandstand-phase-2-sector-99a/location-map.webp",
-  "metaTitle": "ATS Homekraft Grandstand Phase 2 – Residential Flats In Sector 99A Gurgaon",
-  "metaDesc": "ATS Homekraft  Launch New Residential Tower at ATS Grandstand at Sector 99A Gurgaon offers 3/4 BHK apartments with luxurious Amenities in Reasonable Price.",
+  "metaTitle": "ATS Grandstand Phase 2 — Sector 99A, Gurugram | ATS Projects",
+  "metaDesc": "ATS Grandstand Phase 2 in Sector 99A, Gurugram: 3 BHK homes. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-gurugram/ats-grandstand-phase-2-sector-99a/index.html",
   "partial": false
 };

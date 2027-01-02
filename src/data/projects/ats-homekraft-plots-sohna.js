@@ -48,8 +48,8 @@ const project = {
   ],
   "plans": [],
   "locationMap": "/images/projects/ats-homekraft-plots-sohna/location-map.webp",
-  "metaTitle": "ATS Plots Sohna Gurgaon - First Ever Plotted Development By ATS Homekraft",
-  "metaDesc": "ATS Plots Sohna is a upcoming plotted development at Sohna Road Gurgaon. ATS Homekraft Sohna Plots is the best project for investment & living purpose.",
+  "metaTitle": "ATS Homekraft Plots — Sohna, Gurgaon | ATS Projects",
+  "metaDesc": "ATS Homekraft Plots in Sohna, Gurgaon: residential plots. View price, floor plans, gallery & RERA details. Call +91 87997 56026. Enquire for a site visit.",
   "sourceUrl": "https://www.atsproject.in/projects-in-gurugram/ats-homekraft-plots-sohna/index.html",
   "partial": false
 };

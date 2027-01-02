@@ -36,7 +36,7 @@ export default function Footer() {
                 and NCR. Explore premium homes with modern design, comprehensive amenities and
                 well-connected locations.
               </p>
-              <p className="ah-foot-cp"> — not the official ATS website.</p>
+              <p className="ah-foot-cp">Channel-partner website — not the official ATS website.</p>
               <div className="ah-social">
                 <a href={waLink("Hi, I'm interested in an ATS Group project.")} target="_blank" rel="noopener" aria-label="WhatsApp us" data-track="whatsapp_click" onClick={() => track("whatsapp_click")}>
                   <Icon name="chat" size={18} />
@@ -126,7 +126,7 @@ export default function Footer() {
             </Link>
           </div>
           <p className="ah-disclaimer" id="disclaimer">
-            <b>Disclaimer:</b> ATSProject.in is operated by an  for ATS Group.
+            <b>Disclaimer:</b> ATSProject.in is operated by a channel partner for ATS Group.
             It is not the official ATS website. Project details, prices, availability, images and other
             information are for reference only and should be independently verified from the official ATS
             Group sources and the respective state RERA portal before making any purchase decision. {PROJECTS.length} projects listed.

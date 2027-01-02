@@ -81,8 +81,8 @@ const project = {
     "/images/projects/ats-homekraft-residential-nh-24/plan-2.webp"
   ],
   "locationMap": "/images/projects/ats-homekraft-residential-nh-24/location-map.webp",
-  "metaTitle": "ATS Homekraft NH-24 Ghaziabad - Upcoming Residential Project",
-  "metaDesc": "ATS Homekraft NH-24 Ghaziabad is an upcoming residential project by ATS. The project offers 3 BHK Luxury Apartments with modern facilities and easy connectivity.",
+  "metaTitle": "ATS Homekraft Residential — NH-24, Ghaziabad | ATS Projects",
+  "metaDesc": "ATS Homekraft Residential in NH-24, Ghaziabad: 3 BHK homes. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-ghaziabad/ats-homekraft-residential-nh-24/index.html",
   "partial": false
 };

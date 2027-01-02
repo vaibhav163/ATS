@@ -42,8 +42,8 @@ const project = {
   ],
   "plans": [],
   "locationMap": "/images/projects/ats-homekraft-sector-105/location-map.webp",
-  "metaTitle": "ATS Homekraft Sector 105 In Gurugram | Residential Project",
-  "metaDesc": "ATS Homekraft Sector 105 Gurugram is a newly launched residential development that offers 3 & 4 BHK apartments with amazing features in Gurgaon.",
+  "metaTitle": "ATS Homekraft — Sector 105, Gurgaon | ATS Projects",
+  "metaDesc": "ATS Homekraft in Sector 105, Gurgaon: residential Apartments. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-gurugram/ats-homekraft-sector-105/index.html",
   "partial": false
 };

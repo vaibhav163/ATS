@@ -42,8 +42,8 @@ const project = {
   ],
   "plans": [],
   "locationMap": "/images/projects/ats-homekraft-plots-panchkula/location-map.webp",
-  "metaTitle": "ATS Homekraft Plots Panchkula - New Launch Plotted Development",
-  "metaDesc": "ATS Homekraft Plots Panchkula, latest plotted project at Panchkula by ATS Homekraft Group. The project is best for living and investment purpose.",
+  "metaTitle": "ATS Homekraft Plots Panchkula — Panchkula | ATS Projects",
+  "metaDesc": "ATS Homekraft Plots Panchkula in Haryana: residential plots. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-panchkula/ats-homekraft-plots-panchkula/index.html",
   "partial": false
 };

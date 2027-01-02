@@ -68,8 +68,8 @@ const project = {
     "/images/projects/ats-triumph-sector-104-dwarka-expressway/plan-3.webp"
   ],
   "locationMap": "/images/projects/ats-triumph-sector-104-dwarka-expressway/location-map.webp",
-  "metaTitle": "ATS Triumph Gurugram - Apartments In Sector 104 Gurgaon",
-  "metaDesc": "ATS Triumph is a new launch residential project located at Sector 104 Gurugram, Dwarka Expressway. ATS Triumph Gurgaon offers 3 & 4 BHK Flats with world-class amenities.",
+  "metaTitle": "ATS Triumph — Sector 104, Dwarka Expressway, Gurugram",
+  "metaDesc": "ATS Triumph in Sector 104, Dwarka Expressway, Gurugram: 3 & 4 BHK homes. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-gurugram/ats-triumph-sector-104-dwarka-expressway/index.html",
   "partial": false,
   "reraNote": "OC Applied Key Features of th"

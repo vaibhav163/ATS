@@ -60,8 +60,8 @@ const project = {
     "/images/projects/ats-the-hedges-sector-22d-yamuna-expressway/plan-3.webp"
   ],
   "locationMap": "/images/projects/ats-the-hedges-sector-22d-yamuna-expressway/location-map.webp",
-  "metaTitle": "ATS The Hedges - Plots and Flats in Yamuna Expressway Greater Noida",
-  "metaDesc": "ATS The Hedges is a luxurious project in Yamuna Expressway, Greater Noida by ATS Group. The project offers Plots, 2 and 3 Bedrooms with beautiful layout and features.",
+  "metaTitle": "ATS The Hedges — Yamuna Expressway, Greater Noida",
+  "metaDesc": "ATS The Hedges in Sector 22D, Greater Noida: 2 & 3 BHK homes and residential plots. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-greater-noida/ats-the-hedges-sector-22d-yamuna-expressway/index.html",
   "partial": false
 };

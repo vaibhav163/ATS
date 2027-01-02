@@ -71,8 +71,8 @@ const project = {
     "/images/projects/ats-destinaire-sector-1/plan-3.webp"
   ],
   "locationMap": "/images/projects/ats-destinaire-sector-1/location-map.webp",
-  "metaTitle": "ATS Destinaire - 3 & 4 BHK Flats in Sector 1, Greater Noida West",
-  "metaDesc": "ATS Destinaire is a new launch residential project located in Sector 1, Greater Noida West by ATS Group. Offers 3/4 apartments with classy amenities in Noida Extension.",
+  "metaTitle": "ATS Destinaire — Sector 1, Greater Noida West | ATS Projects",
+  "metaDesc": "ATS Destinaire in Sector 1, Greater Noida West: 3 & 4 BHK homes. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-greater-noida/ats-destinaire-sector-1/index.html",
   "partial": false
 };

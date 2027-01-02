@@ -28,8 +28,8 @@ const project = {
     "/images/projects/ats-pragya-gift-city-gandhinagar/plan-1.webp"
   ],
   "locationMap": "/images/projects/ats-pragya-gift-city-gandhinagar/location-map.webp",
-  "metaTitle": "ATS Pragya Gandhinagar – Commercial Project In Gujarat",
-  "metaDesc": "ATS Pragya is a wonderful commercial project in Gandhinagar, Gujarat.  Pragya Business Center  will redefine the nature of global trade and business in India.",
+  "metaTitle": "ATS Pragya — Gift City, Gandhinagar, Gujarat | ATS Projects",
+  "metaDesc": "ATS Pragya in Gift City, Gandhinagar, Gujarat: commercial spaces. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-gujarat/ats-pragya-gift-city-gandhinagar/index.html",
   "partial": false
 };

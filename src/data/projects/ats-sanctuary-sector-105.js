@@ -42,8 +42,8 @@ const project = {
   ],
   "plans": [],
   "locationMap": "/images/projects/ats-sanctuary-sector-105/location-map.webp",
-  "metaTitle": "ATS Homekraft Sanctuary Sector 105 In Gurgaon",
-  "metaDesc": "ATS Homekraft Sanctuary Sector 105 Gurgaon is a new residential project that offers 3 & 4 BHK apartments with amazing features in Gurugram.",
+  "metaTitle": "ATS Homekraft Sanctuary — Sector 105, Gurgaon | ATS Projects",
+  "metaDesc": "ATS Homekraft Sanctuary in Sector 105, Gurgaon: 3 & 4 BHK homes. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-gurugram/ats-sanctuary-sector-105/index.html",
   "partial": false
 };

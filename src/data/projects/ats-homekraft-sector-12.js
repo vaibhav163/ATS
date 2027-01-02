@@ -74,8 +74,8 @@ const project = {
   ],
   "plans": [],
   "locationMap": "/images/projects/ats-homekraft-sector-12/location-map.webp",
-  "metaTitle": "ATS Homekraft Sector 12 Noida Extension | Upcoming Greater Noida West",
-  "metaDesc": "ATS Homekraft Sector 12 is a pre-launch housing project at Noida Extension, Greater Noida West. The project offers spacious home with modern amenities.",
+  "metaTitle": "ATS Homekraft Sector 12 — Sector 12, Greater Noida West",
+  "metaDesc": "ATS Homekraft Sector 12 in Sector 12, Greater Noida West: 2 & 3 BHK homes. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-greater-noida/ats-homekraft-sector-12/index.html",
   "partial": false,
   "reraNote": "Coming Soon"

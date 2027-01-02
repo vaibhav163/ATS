@@ -37,8 +37,8 @@ const project = {
   "gallery": [],
   "plans": [],
   "locationMap": "/images/projects/ats-homekraft-rohini/location-map.webp",
-  "metaTitle": "ATS Homekraft Rohini Delhi - Price, Floor Plans & Master Plan",
-  "metaDesc": "ATS Homekraft Delhi- 2 & 3 BHK Apartments in Rohini, Delhi. Download e-brochure and explore price, floor plans & master plan of ATS Homekraft Rohini Delhi.",
+  "metaTitle": "ATS Rohini — Delhi | ATS Projects",
+  "metaDesc": "ATS Rohini in Delhi: 2 & 3 BHK homes. View price, floor plans, gallery & RERA details. Call +91 87997 56026. Enquire for a site visit.",
   "sourceUrl": "https://www.atsproject.in/projects-in-delhi/ats-homekraft-rohini/index.html",
   "partial": false
 };

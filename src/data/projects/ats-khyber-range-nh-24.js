@@ -74,8 +74,8 @@ const project = {
     "/images/projects/ats-khyber-range-nh-24/plan-3.webp"
   ],
   "locationMap": "/images/projects/ats-khyber-range-nh-24/location-map.webp",
-  "metaTitle": "ATS Khyber Range | ATS Khyber Range Ghaziabad",
-  "metaDesc": "ATS Khyber Range is an upcoming New commercial project located at NH-24 Ghaziabad. The project is best for retail shops and investing purposes with all modern facilities.",
+  "metaTitle": "ATS Khyber Range — NH-24, Ghaziabad | ATS Projects",
+  "metaDesc": "ATS Khyber Range in NH-24, Ghaziabad: commercial spaces. View price, floor plans, gallery & RERA details. Call +91 87997 56026. Enquire for a site visit.",
   "sourceUrl": "https://www.atsproject.in/projects-in-ghaziabad/ats-khyber-range-nh-24/index.html",
   "partial": false
 };

@@ -58,8 +58,8 @@ const project = {
     "/images/projects/ats-rhapsody-sector-1/plan-3.webp"
   ],
   "locationMap": "/images/projects/ats-rhapsody-sector-1/location-map.webp",
-  "metaTitle": "ATS Rhapsody - 3 & 4 BHK Flats in Sector 1, Greater Noida West",
-  "metaDesc": "ATS Rhapsody is a luxurious residential development at Sector 1, Greater Noida West. The project offering 2 and 3 BHK Homes with fantastic facilities at Noida Extension.",
+  "metaTitle": "ATS Rhapsody — Sector 1, Greater Noida West | ATS Projects",
+  "metaDesc": "ATS Rhapsody in Sector 1, Greater Noida West: 3 & 4 BHK homes. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-greater-noida/ats-rhapsody-sector-1/index.html",
   "partial": false
 };

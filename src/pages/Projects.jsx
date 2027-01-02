@@ -61,7 +61,7 @@ export default function Projects() {
 
   return (
     <div className="ap">
-      <Seo title={"All ATS Group Projects (" + PROJECTS.length + ") — Noida, Greater Noida & Ghaziabad"}
+      <Seo title={PROJECTS.length + " ATS Projects in Noida, Greater Noida & Ghaziabad"}
         description={"Browse all " + PROJECTS.length + " ATS Group projects with prices, floor plans, galleries and RERA details. Main focus Noida, Greater Noida and Ghaziabad. Call +91 87997 56026."}
         path="projects" jsonLd={jsonLd} />
       <section className="ap-page-hero">

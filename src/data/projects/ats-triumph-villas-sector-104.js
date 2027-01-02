@@ -56,8 +56,8 @@ const project = {
     "/images/projects/ats-triumph-villas-sector-104/plan-2.webp"
   ],
   "locationMap": "/images/projects/ats-triumph-villas-sector-104/location-map.webp",
-  "metaTitle": "ATS Triumph Villas - Upcoming Project In Sector 104 Gurgaon",
-  "metaDesc": "ATS Triumph is a new launch residential project located at Sector 104 Gurugram, Dwarka Expressway.The Project offers Luxury villas with world-class amenities.",
+  "metaTitle": "ATS Triumph Villas — Sector 104 Gurugram | ATS Projects",
+  "metaDesc": "ATS Triumph Villas in Sector 104 Gurugram: luxury villas. View price, floor plans, gallery & RERA details. Call +91 87997 56026. Enquire for a site visit.",
   "sourceUrl": "https://www.atsproject.in/projects-in-gurugram/ats-triumph-villas-sector-104/index.html",
   "partial": false,
   "reraNote": "Coming Soon Key Features of t"

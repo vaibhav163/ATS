@@ -79,8 +79,8 @@ const project = {
     "/images/projects/ats-kabana-high-sector-4/plan-3.webp"
   ],
   "locationMap": "/images/projects/ats-kabana-high-sector-4/location-map.webp",
-  "metaTitle": "ATS Kabana High - Commercial Project in Sector 4, Greater Noida West",
-  "metaDesc": "ATS Infrastructure presentation a new commercial project ATS Kabana High in Greater Noida West. It offers Retail Shops & Luxury Office Spaces in Sector 4 Noida Extension .",
+  "metaTitle": "ATS Kabana High — Sector 4, Greater Noida West",
+  "metaDesc": "ATS Kabana High in Sector 4, Greater Noida West: commercial spaces. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-greater-noida/ats-kabana-high-sector-4/index.html",
   "partial": false
 };

@@ -48,8 +48,8 @@ const project = {
   ],
   "plans": [],
   "locationMap": "/images/projects/ats-homekraft-plots-sector-35-sohna/location-map.webp",
-  "metaTitle": "ATS Plots Sector 35 Sohna Gurgaon - ATS Homekraft Plots Sohna",
-  "metaDesc": "ATS Homekraft Plots Sector 35 is an upcoming plotted development at Sector 35, Sohna Road Gurgaon.  ATS Plots Sohna is best for investment & living purpose.",
+  "metaTitle": "ATS Homekraft Plots Sohna — Sector 35, Gurgaon",
+  "metaDesc": "ATS Homekraft Plots Sohna in Sector 35, Gurgaon: residential plots. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-gurugram/ats-homekraft-plots-sector-35-sohna/index.html",
   "partial": false
 };

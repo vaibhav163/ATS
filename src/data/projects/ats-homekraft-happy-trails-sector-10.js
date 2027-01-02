@@ -87,8 +87,8 @@ const project = {
     "/images/projects/ats-homekraft-happy-trails-sector-10/plan-3.webp"
   ],
   "locationMap": "/images/projects/ats-homekraft-happy-trails-sector-10/location-map.webp",
-  "metaTitle": "ATS Homekraft Happy Trails - 2 & 3 BHK Flats in Sector 10, Greater Noida West",
-  "metaDesc": "ATS Homekraft Happy Trails is a new launch residential project by ATS Infrastructure. Homekraft Trails is offering 2/3 BHK flats with classy amenities and features.",
+  "metaTitle": "ATS Homekraft Happy Trails — Sector 10, Greater Noida West",
+  "metaDesc": "ATS Homekraft Happy Trails in Sector 10, Greater Noida West: 2 & 3 BHK homes. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-greater-noida/ats-homekraft-happy-trails-sector-10/index.html",
   "partial": false
 };

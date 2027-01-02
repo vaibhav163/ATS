@@ -62,8 +62,8 @@ const project = {
     "/images/projects/ats-pristine-phase-2-sector-150-noida-expressway/plan-3.webp"
   ],
   "locationMap": "/images/projects/ats-pristine-phase-2-sector-150-noida-expressway/location-map.webp",
-  "metaTitle": "ATS Pristine Phase 2 - Residential Villas Sector 150 Noida",
-  "metaDesc": "ATS Pristine Phase 2 offers 2, 3 and 4 BHK Luxurious Residential Villas In Sector 150 Noida. The project provides lavish facilities and easy connectivity in your budget.",
+  "metaTitle": "ATS Pristine Phase 2 — Sports City, Noida Expressway",
+  "metaDesc": "ATS Pristine Phase 2 in Sector 150, Sports City, Noida Expressway: 3 & 4 BHK homes. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-noida/ats-pristine-phase-2-sector-150-noida-expressway/index.html",
   "partial": false
 };

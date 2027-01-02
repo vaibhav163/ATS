@@ -37,8 +37,8 @@ const project = {
   "gallery": [],
   "plans": [],
   "locationMap": "/images/projects/ats-delhi/location-map.webp",
-  "metaTitle": "ATS Homekraft Delhi | Upcoming Residential Project In Delhi",
-  "metaDesc": "ATS Homekraft Delhi is an upcoming residential development at Delhi. ATS Delhi offers premium apartments with best amenities.",
+  "metaTitle": "ATS Delhi — Delhi | ATS Projects",
+  "metaDesc": "ATS Delhi in Delhi: 2 & 3 BHK homes. View price, floor plans, gallery & RERA details. Call +91 87997 56026. Enquire for a site visit.",
   "sourceUrl": "https://www.atsproject.in/projects-in-delhi/ats-delhi/index.html",
   "partial": false
 };

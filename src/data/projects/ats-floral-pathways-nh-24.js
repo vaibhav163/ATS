@@ -87,8 +87,8 @@ const project = {
     "/images/projects/ats-floral-pathways-nh-24/plan-2.webp"
   ],
   "locationMap": "/images/projects/ats-floral-pathways-nh-24/location-map.webp",
-  "metaTitle": "ATS Floral Pathways NH 24 Ghaziabad - 3 BHK Residences By Homekraft",
-  "metaDesc": "ATS Floral Pathways is a new launch residential project by ATS Homekraft. The project offers 3 BHK apartments with modern amenities at NH-24 Ghaziabad.",
+  "metaTitle": "ATS Floral Pathways — NH-24, Ghaziabad | ATS Projects",
+  "metaDesc": "ATS Floral Pathways in NH-24, Ghaziabad: 3 BHK homes. View price, floor plans, gallery & RERA details. Call +91 87997 56026. Enquire for a site visit.",
   "sourceUrl": "https://www.atsproject.in/projects-in-ghaziabad/ats-floral-pathways-nh-24/index.html",
   "partial": false
 };

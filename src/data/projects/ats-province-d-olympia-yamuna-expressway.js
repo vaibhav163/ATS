@@ -45,8 +45,8 @@ const project = {
   ],
   "plans": [],
   "locationMap": "/images/projects/ats-province-d-olympia-yamuna-expressway/location-map.webp",
-  "metaTitle": "ATS Province D Olympia | Plots In Yamuna Expressway Greater Noida",
-  "metaDesc": "ATS Province D Olympia is an ongoing plotted development at Yamuna Expressway Greater Noida by ATS Group. The project offers luxurious plots with modern amenities.",
+  "metaTitle": "ATS Province D Olympia — Yamuna Expressway Greater Noida",
+  "metaDesc": "ATS Province D Olympia in Yamuna Expressway Greater Noida: residential plots. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-greater-noida/ats-province-d-olympia-yamuna-expressway/index.html",
   "partial": false
 };

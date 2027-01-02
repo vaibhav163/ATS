@@ -62,8 +62,8 @@ const project = {
     "/images/projects/ats-mashobra-hills/plan-1.webp"
   ],
   "locationMap": "/images/projects/ats-mashobra-hills/location-map.webp",
-  "metaTitle": "ATS Mashobra Hills - Upcoming Residences At Shimla",
-  "metaDesc": "ATS Mashobra is an upcoming residential development by ATS Greens at Mashobra Hills, Shimla. ATS Shimla Offers 2 & 3 BHK Flats with modern amenities.",
+  "metaTitle": "ATS Mashobra — Mashobra Shimla | ATS Projects",
+  "metaDesc": "ATS Mashobra in Mashobra Shimla: 2 & 3 BHK homes. View price, floor plans, gallery & RERA details. Call +91 87997 56026. Enquire for a site visit.",
   "sourceUrl": "https://www.atsproject.in/projects-in-shimla/ats-mashobra-hills/index.html",
   "partial": false
 };

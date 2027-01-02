@@ -90,8 +90,8 @@ const project = {
     "/images/projects/ats-tourmaline-sector-109-dwarka-expressway/plan-3.webp"
   ],
   "locationMap": "/images/projects/ats-tourmaline-sector-109-dwarka-expressway/location-map.webp",
-  "metaTitle": "ATS Tourmaline, Sector 109 Gurgaon, Dwarka Expressway",
-  "metaDesc": "ATS Tourmaline, ATS Tourmaline Gurgaon, ATS Tourmaline Dwarka Expressway, ATS Tourmaline Sector 109 Gurgaon, ATS Tourmaline Gurugram, ATS Tourmaline Luxurious Residences, ATS Tourmaline Project",
+  "metaTitle": "ATS Tourmaline — Sector 109, Dwarka Expressway, Gurugram",
+  "metaDesc": "ATS Tourmaline in Sector 109, Dwarka Expressway, Gurugram: 3 & 4 BHK homes. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-gurugram/ats-tourmaline-sector-109-dwarka-expressway/index.html",
   "partial": false
 };

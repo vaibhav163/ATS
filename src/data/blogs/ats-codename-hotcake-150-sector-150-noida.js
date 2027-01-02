@@ -3,8 +3,8 @@
 const blog = {
   "slug": "ats-codename-hotcake-150-sector-150-noida",
   "title": "ATS Codename Hotcake 150: Discover Premium Golf-Facing Residences in Sector 150, Noida",
-  "seoTitle": "ATS Codename Hotcake 150, Sector 150 Noida — 3 & 4 BHK Golf Residences | ATS Projects",
-  "description": "ATS Codename Hotcake 150 in Sports City, Sector 150, Noida offers 3 & 4 BHK golf-facing residences with servant rooms across nine towers. Highlights, amenities, location advantages and FAQs — checked 17 Dec 2026, price on request.",
+  "seoTitle": "ATS Codename Hotcake 150, Sector 150 Noida — 3 & 4 BHK",
+  "description": "ATS Codename Hotcake 150, Sector 150 Noida: 3 & 4 BHK golf-facing residences, amenities, location and FAQs — checked 17 Dec 2026, price on request.",
   "datePublished": "2026-12-17",
   "dateLabel": "17 December 2026",
   "category": "Project Guide",

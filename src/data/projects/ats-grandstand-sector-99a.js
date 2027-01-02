@@ -69,8 +69,8 @@ const project = {
     "/images/projects/ats-grandstand-sector-99a/plan-3.webp"
   ],
   "locationMap": "/images/projects/ats-grandstand-sector-99a/location-map.webp",
-  "metaTitle": "ATS Grandstand Gurugram - Apartments In Sector 99 Gurgaon",
-  "metaDesc": "ATS Grandstand Gurugram is a new housing project offering spacious 2BHK and 3BHK Apartments in Sector 99 A Gurgaon developed by ATS Infrastructure.",
+  "metaTitle": "ATS Grandstand — Sector 99A, Gurugram | ATS Projects",
+  "metaDesc": "ATS Grandstand in Sector 99A, Gurugram: 3 BHK homes. View price, floor plans, gallery & RERA details. Call +91 87997 56026. Enquire for a site visit.",
   "sourceUrl": "https://www.atsproject.in/projects-in-gurugram/ats-grandstand-sector-99a/index.html",
   "partial": false
 };

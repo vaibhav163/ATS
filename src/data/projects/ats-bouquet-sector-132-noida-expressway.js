@@ -81,8 +81,8 @@ const project = {
     "/images/projects/ats-bouquet-sector-132-noida-expressway/plan-1.webp"
   ],
   "locationMap": "/images/projects/ats-bouquet-sector-132-noida-expressway/location-map.webp",
-  "metaTitle": "ATS Bouquet - Commercial Project In Sector 132 Noida Expressway",
-  "metaDesc": "ATS Bouquet is a luxurious commercial project in Sector 132 Noida Expressway by ATS. The project offers retail shops and offices in your budget at Noida.",
+  "metaTitle": "ATS Bouquet — Sector 132, Noida Expressway, Noida",
+  "metaDesc": "ATS Bouquet in Sector 132, Noida Expressway, Noida: commercial spaces. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-noida/ats-bouquet-sector-132-noida-expressway/index.html",
   "partial": false
 };

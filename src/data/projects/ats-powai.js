@@ -37,8 +37,8 @@ const project = {
   "gallery": [],
   "plans": [],
   "locationMap": "/images/projects/ats-powai/location-map.webp",
-  "metaTitle": "ATS Homekraft Powai | New Launch Project In Mumbai",
-  "metaDesc": "ATS Powai is an upcoming residential project at Powai, Mumbai by ATS Homekraft. The project offers luxurious apartments at reasonable price.",
+  "metaTitle": "ATS Powai — Powai, Mumbai | ATS Projects",
+  "metaDesc": "ATS Powai in Powai, Mumbai: 2 & 3 BHK homes. View price, floor plans, gallery & RERA details. Call +91 87997 56026. Enquire for a site visit.",
   "sourceUrl": "https://www.atsproject.in/projects-in-mumbai/ats-powai/index.html",
   "partial": false
 };

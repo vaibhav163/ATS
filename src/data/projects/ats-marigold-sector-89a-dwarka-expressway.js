@@ -72,8 +72,8 @@ const project = {
     "/images/projects/ats-marigold-sector-89a-dwarka-expressway/plan-3.webp"
   ],
   "locationMap": "/images/projects/ats-marigold-sector-89a-dwarka-expressway/location-map.webp",
-  "metaTitle": "ATS Marigold Gurgaon - 2/3 BHK Flats In Sector 89 A Gurugram",
-  "metaDesc": "ATS Marigold is a new luxurious residential project in Gurgaon, Sector 89 A. This is offering spacious 2/3 BHK apartments with world-class amenities in Gurugram.",
+  "metaTitle": "ATS Marigold — Sector 89A, Dwarka Expressway, Gurugram",
+  "metaDesc": "ATS Marigold in Sector 89A, Dwarka Expressway, Gurugram: 3 BHK homes. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-gurugram/ats-marigold-sector-89a-dwarka-expressway/index.html",
   "partial": false
 };

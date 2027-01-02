@@ -39,8 +39,8 @@ const project = {
   "gallery": [],
   "plans": [],
   "locationMap": "",
-  "metaTitle": "ATS Commercial Greater Noida | Retail Shops In Greater Noida",
-  "metaDesc": "ATS Coming Soon with the upcoming commercial projects in Greater Noida. It offers Retail Shops & Luxury Office Spaces in best rates .",
+  "metaTitle": "ATS Commercial — Greater Noida | ATS Projects",
+  "metaDesc": "ATS Commercial in Greater Noida: commercial spaces. View price, floor plans, gallery & RERA details. Call +91 87997 56026. Enquire for a site visit.",
   "sourceUrl": "https://www.atsproject.in/projects-in-greater-noida/ats-commercial-greater-noida/index.html",
   "partial": false
 };

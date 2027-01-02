@@ -68,8 +68,8 @@ const project = {
     "/images/projects/ats-homekraft-nobility-sector-4/plan-2.webp"
   ],
   "locationMap": "/images/projects/ats-homekraft-nobility-sector-4/location-map.webp",
-  "metaTitle": "ATS Nobility – ATS Homekraft Nobility in Sector 4 Greater Noida",
-  "metaDesc": "ATS Homekraft Nobility is a new launch residential project in Noida Extension, Greater Noida West. It is offering 3 BHK size 1675 sq.ft flats with world-class amenities.",
+  "metaTitle": "ATS Homekraft Nobility — Sector 4, Greater Noida West",
+  "metaDesc": "ATS Homekraft Nobility in Sector 4, Greater Noida West: 3 BHK homes. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-greater-noida/ats-homekraft-nobility-sector-4/index.html",
   "partial": false
 };

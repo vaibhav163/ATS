@@ -68,8 +68,8 @@ const project = {
   ],
   "plans": [],
   "locationMap": "/images/projects/ats-homekraft-pious-hideaways-phase-2-sector-150/location-map.webp",
-  "metaTitle": "ATS Homekraft Pious Hideaways Phase 2, Sector 150 Noida",
-  "metaDesc": "ATS Homekraft Pious Hideaways Phase 2 is an upcoming residential tower at Sector 150 Noida. The project offers 3 and 5 BHK spacious apartments with amenities.",
+  "metaTitle": "ATS Homekraft Pious Hideaways Phase 2 — Sector 150, Noida",
+  "metaDesc": "ATS Homekraft Pious Hideaways Phase 2 in Noida Expressway, Noida: 3 & 5 BHK homes. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-noida/ats-homekraft-pious-hideaways-phase-2-sector-150/index.html",
   "partial": false
 };

@@ -21,11 +21,10 @@ export default function CityPage({ citySlug }) {
   }, [city, meta]);
   if (!meta) return <NotFound />;
 
-  const title = "ATS Projects in " + meta.name + " — ATS Greens & Homekraft | Channel Partner";
+  const title = "ATS Projects in " + meta.name + " | ATS Greens & Homekraft";
   const description =
-    "Explore " + list.length + " ATS Group projects in " + meta.name + ": " +
-    list.slice(0, 4).map((p) => p.name).join(", ") + (list.length > 4 ? " and more" : "") +
-    ". Prices, floor plans, galleries and RERA details. Call +91 87997 56026.";
+    "Explore " + list.length + " ATS Group project" + (list.length === 1 ? "" : "s") + " in " + meta.name +
+    " — prices, floor plans, galleries and RERA details. Call +91 87997 56026 to book a site visit.";
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [

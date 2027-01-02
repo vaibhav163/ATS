@@ -3,8 +3,8 @@
 const blog = {
   "slug": "ats-destinaire-phase-2-sector-1-greater-noida-west",
   "title": "ATS Destinaire Phase 2 in Sector 1, Greater Noida West",
-  "seoTitle": "ATS Destinaire Phase 2, Sector 1 Greater Noida West — Buyer Guide | ATS Projects",
-  "description": "ATS Destinaire Phase 2 in Sector 1, Greater Noida West is listed as upcoming with no separate UP RERA number verified yet. What the listing shows, the Aqua Line extension, amenities, sizes and FAQs — checked 14 Dec 2026.",
+  "seoTitle": "ATS Destinaire Phase 2, Sector 1 Greater Noida West Guide",
+  "description": "ATS Destinaire Phase 2, Sector 1 Greater Noida West: upcoming, no separate UP RERA verified yet. Amenities, sizes and FAQs — checked 14 Dec 2026.",
   "datePublished": "2026-12-14",
   "dateLabel": "14 December 2026",
   "category": "Buyer Guide",

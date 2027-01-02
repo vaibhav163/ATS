@@ -42,8 +42,8 @@ const project = {
   ],
   "plans": [],
   "locationMap": "/images/projects/ats-homekraft-1000-trees-plots-sector-105/location-map.webp",
-  "metaTitle": "ATS Homekraft 1000 Trees Plots - ATS Plots Sector 105 Gurgaon",
-  "metaDesc": "ATS Homekraft 1000 Trees is an upcoming residential plotted development at Sector 105, Gurgaon. ATS Plots Gurugram is the best project for investment & living purpose.",
+  "metaTitle": "ATS Homekraft 1000 Trees Plots — Sector 105, Gurugram",
+  "metaDesc": "ATS Homekraft 1000 Trees Plots in Sector 105, Gurugram: residential plots. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-gurugram/ats-homekraft-1000-trees-plots-sector-105/index.html",
   "partial": false
 };

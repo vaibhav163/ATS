@@ -40,8 +40,8 @@ const project = {
     "/images/projects/ats-le-grandiose-phase-2-sector-150/plan-1.webp"
   ],
   "locationMap": "/images/projects/ats-le-grandiose-phase-2-sector-150/location-map.webp",
-  "metaTitle": "ATS Le Grandiose Phase 2 At Sector 150 Noida",
-  "metaDesc": "ATS Le Grandiose Phase 2 is an upcoming residential launch by ATS Greens Infrastructure. The development offers 3 & 4 BHK Residences in Sector 150 Noida Expressway.",
+  "metaTitle": "ATS Le Grandiose Phase 2 — Sector 150, Noida | ATS Projects",
+  "metaDesc": "ATS Le Grandiose Phase 2 in Sector 150, Noida: 3 & 4 BHK homes. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-noida/ats-le-grandiose-phase-2-sector-150/index.html",
   "partial": false,
   "reraNote": "On Request"

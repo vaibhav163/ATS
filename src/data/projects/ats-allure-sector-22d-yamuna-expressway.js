@@ -69,8 +69,8 @@ const project = {
     "/images/projects/ats-allure-sector-22d-yamuna-expressway/plan-3.webp"
   ],
   "locationMap": "/images/projects/ats-allure-sector-22d-yamuna-expressway/location-map.webp",
-  "metaTitle": "ATS Allure Yamuna Expressway - Luxury Flats In Greater Noida",
-  "metaDesc": "ATS Allure is a residential project offering 2 BHK & 3 BHK luxurious apartments with world-class features. The Project is located at Yamuna Expressway Greater Noida.",
+  "metaTitle": "ATS Allure — Sector 22D, Yamuna Expressway, Greater Noida",
+  "metaDesc": "ATS Allure in Sector 22D, Yamuna Expressway, Greater Noida: 2 & 3 BHK homes. View price, floor plans, gallery & RERA details. Call +91 87997 56026.",
   "sourceUrl": "https://www.atsproject.in/projects-in-greater-noida/ats-allure-sector-22d-yamuna-expressway/index.html",
   "partial": false
 };
